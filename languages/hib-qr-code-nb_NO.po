@@ -1,0 +1,373 @@
+# Norwegian Bokmål (Norway) translations for HIB QR Code.
+# Copyright (C) 2026 Hans Ivar Bendiksen
+# This file is distributed under the same license as the HIB QR Code
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: HIB QR Code 1.0.1\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-15 00:00+0000\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Hans Ivar Bendiksen\n"
+"Language: nb_NO\n"
+"Language-Team: Bokmål\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.10.3\n"
+
+#: panel.php:59
+msgid "Access denied."
+msgstr "Ingen tilgang."
+
+#: product.php:136
+msgid "Add a visible explanation or alternative to scanning."
+msgstr "Skriv en synlig forklaring eller et alternativ til skanning."
+
+#: hib-qr-code.php:203
+msgid "Adjust the block in the settings sidebar."
+msgstr "Tilpass blokken i sidepanelet for innstillinger."
+
+#: product.php:111
+msgid "Background"
+msgstr "Bakgrunn"
+
+#: product.php:148
+msgid ""
+"Block content is stored with this post, including revisions. Publishing "
+"makes the encoded data public. For private codes use the local generator "
+"in HIB Tools."
+msgstr ""
+"Blokkinnhold lagres sammen med innlegget, også i revisjoner. Ved "
+"publisering blir opplysningene offentlige. Bruk den lokale generatoren i "
+"HIB Tools for private koder."
+
+#: product.php:32
+msgid "Calendar event"
+msgstr "Kalenderhendelse"
+
+#: product.php:135
+msgid "Caption below the code"
+msgstr "Bildetekst under koden"
+
+#: product.php:149
+msgid "Check the content and required fields."
+msgstr "Kontroller innholdet og de obligatoriske feltene."
+
+#: product.php:152
+msgid "Choose a darker code on a lighter background for better contrast."
+msgstr "Velg en mørkere kode på lysere bakgrunn for bedre kontrast."
+
+#: hib-qr-code.php:202 panel.php:153
+msgid "Choose image"
+msgstr "Velg bilde"
+
+#: product.php:192
+msgid "Clear local data"
+msgstr "Tøm lokale data"
+
+#: product.php:115
+msgid "Clear margin in modules"
+msgstr "Fri marg i moduler"
+
+#: product.php:107
+msgid "Code color"
+msgstr "Kodefarge"
+
+#: product.php:30
+msgid "Contact card"
+msgstr "Kontaktkort"
+
+#: product.php:21
+msgid "Content"
+msgstr "Innhold"
+
+#: product.php:233
+msgid "Copy image"
+msgstr "Kopier bilde"
+
+#: product.php:156
+msgid "Could not copy the image. Download the PNG instead."
+msgstr "Kunne ikke kopiere bildet. Last ned PNG-filen i stedet."
+
+#: product.php:23
+msgid "Current page"
+msgstr "Gjeldende side"
+
+#: panel.php:198
+msgid "Dark mode"
+msgstr "Mørk modus"
+
+#: product.php:231
+msgid "Download PNG"
+msgstr "Last ned PNG"
+
+#: product.php:232
+msgid "Download SVG"
+msgstr "Last ned SVG"
+
+#: product.php:26 product.php:76 product.php:77
+msgid "Email"
+msgstr "E-post"
+
+#: product.php:41
+msgid "Email address"
+msgstr "E-postadresse"
+
+#: product.php:238
+msgid "Enable JavaScript to generate this QR code locally."
+msgstr "Slå på JavaScript for å lage denne QR-koden lokalt."
+
+#: product.php:85
+msgid "End in local calendar time"
+msgstr "Slutt i lokal kalendertid"
+
+#: product.php:84
+msgid "End time"
+msgstr "Sluttid"
+
+#: panel.php:211
+msgid "Erase settings when this plugin is deleted"
+msgstr "Fjern innstillingene når utvidelsen slettes"
+
+#: product.php:120
+msgid "Error correction"
+msgstr "Feilkorrigering"
+
+#: product.php:47
+msgid "Event name"
+msgstr "Navn på arrangementet"
+
+#: product.php:52
+msgid "Extra information"
+msgstr "Tilleggsinformasjon"
+
+#: product.php:157
+msgid "Finish the code before exporting."
+msgstr "Fullfør koden før eksport."
+
+#: product.php:45
+msgid "Full name"
+msgstr "Fullt navn"
+
+#: product.php:125
+msgid "H · Highest"
+msgstr "H · Høyest"
+
+#: product.php:155
+msgid "Image copied."
+msgstr "Bildet er kopiert."
+
+#: product.php:116
+msgid "Keep at least four clear squares on each side."
+msgstr "La minst fire ruter være tomme på hver side."
+
+#: product.php:122
+msgid "L · Low"
+msgstr "L · Lav"
+
+#: product.php:46
+msgid "Latitude, longitude (decimal degrees)"
+msgstr "Breddegrad, lengdegrad (desimalgrader med punktum)"
+
+#: panel.php:218
+msgid "Live preview"
+msgstr "Forhåndsvisning"
+
+#: product.php:189
+msgid "Local generator"
+msgstr "Lokal generator"
+
+#: product.php:57
+msgid "Location"
+msgstr "Sted"
+
+#: product.php:154
+msgid "Logo omitted. Choose a local raster image and a short payload."
+msgstr "Logoen ble utelatt. Velg et lokalt rasterbilde og kort innhold."
+
+#: product.php:123
+msgid "M · Medium"
+msgstr "M · Middels"
+
+#: product.php:31
+msgid "Map coordinates"
+msgstr "Kartkoordinater"
+
+#: product.php:54
+msgid "Message"
+msgstr "Melding"
+
+#: product.php:43
+msgid "Mobile number"
+msgstr "Mobilnummer"
+
+#: product.php:44
+msgid "Network name (SSID)"
+msgstr "Nettverksnavn (SSID)"
+
+#: product.php:190
+msgid ""
+"Only the appearance settings above are saved. These fields stay in this "
+"tab. The current page here is your homepage. Anyone who receives the QR "
+"image can read its contents."
+msgstr ""
+"Bare utseendeinnstillingene over lagres. Disse feltene blir i denne "
+"fanen. Gjeldende side er her forsiden din. Alle som får QR-bildet kan "
+"lese innholdet."
+
+#: product.php:64
+msgid "Open network"
+msgstr "Åpent nettverk"
+
+#: product.php:130
+msgid "Optional center logo"
+msgstr "Valgfri logo i midten"
+
+#: product.php:56
+msgid "Organization"
+msgstr "Organisasjon"
+
+#: panel.php:190
+msgid "Original settings restored."
+msgstr "Standardinnstillingene er gjenopprettet."
+
+#: product.php:72 product.php:73
+msgid "Phone"
+msgstr "Telefon"
+
+#: product.php:27
+msgid "Phone call"
+msgstr "Telefonsamtale"
+
+#: product.php:42
+msgid "Phone number"
+msgstr "Telefonnummer"
+
+#: product.php:25
+msgid "Plain text"
+msgstr "Ren tekst"
+
+#: panel.php:208
+msgid "Plugin preferences"
+msgstr "Valg for utvidelsen"
+
+#: panel.php:39
+msgid "Preview unavailable. Check your values and try again."
+msgstr "Forhåndsvisning er utilgjengelig. Sjekk verdiene og prøv igjen."
+
+#: product.php:234
+msgid "Print"
+msgstr "Skriv ut"
+
+#: product.php:124
+msgid "Q · High"
+msgstr "Q · Høy"
+
+#: product.php:159
+msgid "QR code"
+msgstr "QR-kode"
+
+#: hib-qr-code.php:202
+msgid "Remove"
+msgstr "Fjern"
+
+#: product.php:158
+msgid "Required"
+msgstr "Obligatorisk"
+
+#: panel.php:225
+msgid "Restore defaults"
+msgstr "Gjenopprett standardvalg"
+
+#: panel.php:40
+msgid "Restore the original settings?"
+msgstr "Gjenopprette de opprinnelige innstillingene?"
+
+#: product.php:28
+msgid "SMS"
+msgstr "SMS"
+
+#: panel.php:224
+msgid "Save changes"
+msgstr "Lagre endringer"
+
+#: panel.php:179
+msgid "Settings"
+msgstr "Innstillinger"
+
+#: panel.php:190
+msgid "Settings saved."
+msgstr "Innstillingene er lagret."
+
+#: product.php:103
+msgid "Size in pixels"
+msgstr "Størrelse i piksler"
+
+#: product.php:81
+msgid "Start in local calendar time"
+msgstr "Start i lokal kalendertid"
+
+#: product.php:80
+msgid "Start time"
+msgstr "Starttid"
+
+#: product.php:55
+msgid "Subject"
+msgstr "Emne"
+
+#: product.php:40
+msgid "Text"
+msgstr "Tekst"
+
+#: product.php:153
+msgid "The logo covers some modules. Test the final code with a phone."
+msgstr "Logoen dekker noen ruter. Test den ferdige koden med en telefon."
+
+#: product.php:150
+msgid "This data does not fit. Shorten it or reduce error correction."
+msgstr "Innholdet er for langt. Kort det ned eller reduser feilkorrigeringen."
+
+#: product.php:39
+msgid "URL starting with https:// or http://"
+msgstr "Nettadresse med https:// eller http://"
+
+#: product.php:151
+msgid "Use a larger size to make scanning easier."
+msgstr "Øk størrelsen for å gjøre skanningen enklere."
+
+#: product.php:131
+msgid ""
+"Use a square, local PNG, JPEG or WebP. The logo uses high correction and "
+"stays under one fifth of the code width."
+msgstr ""
+"Bruk en kvadratisk, lokal PNG-, JPEG- eller WebP-fil. Logoen bruker høy "
+"feilkorrigering og blir mindre enn en femdel av kodebredden."
+
+#: panel.php:196
+msgid "User guide"
+msgstr "Brukerveiledning"
+
+#: product.php:37
+msgid "Value"
+msgstr "Verdi"
+
+#: product.php:24
+msgid "Website URL"
+msgstr "Nettadresse"
+
+#: product.php:29
+msgid "Wi-Fi network"
+msgstr "Wi-Fi-nettverk"
+
+#: product.php:68 product.php:69
+msgid "Wi-Fi password"
+msgstr "Wi-Fi-passord"
+
+#: product.php:62 product.php:63
+msgid "Wi-Fi security"
+msgstr "Wi-Fi-sikkerhet"
+

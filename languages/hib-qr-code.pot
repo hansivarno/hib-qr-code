@@ -1,0 +1,363 @@
+# Translations template for HIB QR Code.
+# Copyright (C) 2026 Hans Ivar Bendiksen
+# This file is distributed under the same license as the HIB QR Code
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: HIB QR Code 1.0.1\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-15 00:00+0000\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Hans Ivar Bendiksen\n"
+"Language-Team: Bokmål\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.10.3\n"
+
+#: panel.php:59
+msgid "Access denied."
+msgstr ""
+
+#: product.php:136
+msgid "Add a visible explanation or alternative to scanning."
+msgstr ""
+
+#: hib-qr-code.php:203
+msgid "Adjust the block in the settings sidebar."
+msgstr ""
+
+#: product.php:111
+msgid "Background"
+msgstr ""
+
+#: product.php:148
+msgid ""
+"Block content is stored with this post, including revisions. Publishing "
+"makes the encoded data public. For private codes use the local generator "
+"in HIB Tools."
+msgstr ""
+
+#: product.php:32
+msgid "Calendar event"
+msgstr ""
+
+#: product.php:135
+msgid "Caption below the code"
+msgstr ""
+
+#: product.php:149
+msgid "Check the content and required fields."
+msgstr ""
+
+#: product.php:152
+msgid "Choose a darker code on a lighter background for better contrast."
+msgstr ""
+
+#: hib-qr-code.php:202 panel.php:153
+msgid "Choose image"
+msgstr ""
+
+#: product.php:192
+msgid "Clear local data"
+msgstr ""
+
+#: product.php:115
+msgid "Clear margin in modules"
+msgstr ""
+
+#: product.php:107
+msgid "Code color"
+msgstr ""
+
+#: product.php:30
+msgid "Contact card"
+msgstr ""
+
+#: product.php:21
+msgid "Content"
+msgstr ""
+
+#: product.php:233
+msgid "Copy image"
+msgstr ""
+
+#: product.php:156
+msgid "Could not copy the image. Download the PNG instead."
+msgstr ""
+
+#: product.php:23
+msgid "Current page"
+msgstr ""
+
+#: panel.php:198
+msgid "Dark mode"
+msgstr ""
+
+#: product.php:231
+msgid "Download PNG"
+msgstr ""
+
+#: product.php:232
+msgid "Download SVG"
+msgstr ""
+
+#: product.php:26 product.php:76 product.php:77
+msgid "Email"
+msgstr ""
+
+#: product.php:41
+msgid "Email address"
+msgstr ""
+
+#: product.php:238
+msgid "Enable JavaScript to generate this QR code locally."
+msgstr ""
+
+#: product.php:85
+msgid "End in local calendar time"
+msgstr ""
+
+#: product.php:84
+msgid "End time"
+msgstr ""
+
+#: panel.php:211
+msgid "Erase settings when this plugin is deleted"
+msgstr ""
+
+#: product.php:120
+msgid "Error correction"
+msgstr ""
+
+#: product.php:47
+msgid "Event name"
+msgstr ""
+
+#: product.php:52
+msgid "Extra information"
+msgstr ""
+
+#: product.php:157
+msgid "Finish the code before exporting."
+msgstr ""
+
+#: product.php:45
+msgid "Full name"
+msgstr ""
+
+#: product.php:125
+msgid "H · Highest"
+msgstr ""
+
+#: product.php:155
+msgid "Image copied."
+msgstr ""
+
+#: product.php:116
+msgid "Keep at least four clear squares on each side."
+msgstr ""
+
+#: product.php:122
+msgid "L · Low"
+msgstr ""
+
+#: product.php:46
+msgid "Latitude, longitude (decimal degrees)"
+msgstr ""
+
+#: panel.php:218
+msgid "Live preview"
+msgstr ""
+
+#: product.php:189
+msgid "Local generator"
+msgstr ""
+
+#: product.php:57
+msgid "Location"
+msgstr ""
+
+#: product.php:154
+msgid "Logo omitted. Choose a local raster image and a short payload."
+msgstr ""
+
+#: product.php:123
+msgid "M · Medium"
+msgstr ""
+
+#: product.php:31
+msgid "Map coordinates"
+msgstr ""
+
+#: product.php:54
+msgid "Message"
+msgstr ""
+
+#: product.php:43
+msgid "Mobile number"
+msgstr ""
+
+#: product.php:44
+msgid "Network name (SSID)"
+msgstr ""
+
+#: product.php:190
+msgid ""
+"Only the appearance settings above are saved. These fields stay in this "
+"tab. The current page here is your homepage. Anyone who receives the QR "
+"image can read its contents."
+msgstr ""
+
+#: product.php:64
+msgid "Open network"
+msgstr ""
+
+#: product.php:130
+msgid "Optional center logo"
+msgstr ""
+
+#: product.php:56
+msgid "Organization"
+msgstr ""
+
+#: panel.php:190
+msgid "Original settings restored."
+msgstr ""
+
+#: product.php:72 product.php:73
+msgid "Phone"
+msgstr ""
+
+#: product.php:27
+msgid "Phone call"
+msgstr ""
+
+#: product.php:42
+msgid "Phone number"
+msgstr ""
+
+#: product.php:25
+msgid "Plain text"
+msgstr ""
+
+#: panel.php:208
+msgid "Plugin preferences"
+msgstr ""
+
+#: panel.php:39
+msgid "Preview unavailable. Check your values and try again."
+msgstr ""
+
+#: product.php:234
+msgid "Print"
+msgstr ""
+
+#: product.php:124
+msgid "Q · High"
+msgstr ""
+
+#: product.php:159
+msgid "QR code"
+msgstr ""
+
+#: hib-qr-code.php:202
+msgid "Remove"
+msgstr ""
+
+#: product.php:158
+msgid "Required"
+msgstr ""
+
+#: panel.php:225
+msgid "Restore defaults"
+msgstr ""
+
+#: panel.php:40
+msgid "Restore the original settings?"
+msgstr ""
+
+#: product.php:28
+msgid "SMS"
+msgstr ""
+
+#: panel.php:224
+msgid "Save changes"
+msgstr ""
+
+#: panel.php:179
+msgid "Settings"
+msgstr ""
+
+#: panel.php:190
+msgid "Settings saved."
+msgstr ""
+
+#: product.php:103
+msgid "Size in pixels"
+msgstr ""
+
+#: product.php:81
+msgid "Start in local calendar time"
+msgstr ""
+
+#: product.php:80
+msgid "Start time"
+msgstr ""
+
+#: product.php:55
+msgid "Subject"
+msgstr ""
+
+#: product.php:40
+msgid "Text"
+msgstr ""
+
+#: product.php:153
+msgid "The logo covers some modules. Test the final code with a phone."
+msgstr ""
+
+#: product.php:150
+msgid "This data does not fit. Shorten it or reduce error correction."
+msgstr ""
+
+#: product.php:39
+msgid "URL starting with https:// or http://"
+msgstr ""
+
+#: product.php:151
+msgid "Use a larger size to make scanning easier."
+msgstr ""
+
+#: product.php:131
+msgid ""
+"Use a square, local PNG, JPEG or WebP. The logo uses high correction and "
+"stays under one fifth of the code width."
+msgstr ""
+
+#: panel.php:196
+msgid "User guide"
+msgstr ""
+
+#: product.php:37
+msgid "Value"
+msgstr ""
+
+#: product.php:24
+msgid "Website URL"
+msgstr ""
+
+#: product.php:29
+msgid "Wi-Fi network"
+msgstr ""
+
+#: product.php:68 product.php:69
+msgid "Wi-Fi password"
+msgstr ""
+
+#: product.php:62 product.php:63
+msgid "Wi-Fi security"
+msgstr ""
+

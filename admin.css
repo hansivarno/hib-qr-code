@@ -1,0 +1,48 @@
+.hibe-panel .hib-qr-local {
+	padding: 1.35rem;
+	border-radius: 1rem;
+	border: 1px solid currentColor;
+	min-inline-size: 0;
+}
+.hibe-panel .hib-qr-local legend { font-size: 1.15rem; font-weight: 700; padding-inline: .5rem }
+.hibe-panel .hib-qr-inputs { display:grid; gap:1rem; margin-block: 1rem }
+.hibe-panel .hib-qr-inputs label { display: block; font-weight: 600; margin-block-end: .3rem }
+.hibe-panel .hib-qr-inputs :is(select,input,textarea) {
+	background: var(--hibe-paper, #fffdf7);
+	color:#264653;
+	border:1px solid #637981;
+	border-radius:.5rem;
+	padding:.5rem;
+	width:100%;
+	max-width:100%;
+	line-height: 1.5;
+	min-height: 48px;
+	font-size:1rem;
+}
+.hibe-panel[data-theme=dark] .hib-qr-inputs :is(select,input,textarea) { background:#173139; color:#fffdf7; color-scheme:dark }
+.hibe-panel .hib-qr-tools {
+	display:flex;
+	gap:.5rem;
+	flex-wrap:wrap;
+	justify-content:center;
+	margin-block-start:1rem;
+}
+.hibe-panel .hib-qr-tools button {
+	background:#264653;
+	border:1px solid #9ab5bd;
+	color:white;
+	padding:.5rem .85rem;
+	border-radius:.6rem;
+	min-block-size:48px;
+	cursor:pointer;
+	font-weight:600;
+}
+.hibe-panel .hib-qr-tools button:hover { background:#146a60 }
+.hibe-panel .hib-qr-tools [hidden] {display:none}
+.hibe-panel :is(.hib-qr-tools,.hib-qr-local) :focus-visible {outline:3px solid currentColor; outline-offset:3px}
+@media print {
+	body:has(.hibe-panel .hib-qr-tools) * {visibility:hidden}
+	body .hibe-panel .hib-qr-code, body .hibe-panel .hib-qr-code * {visibility:visible}
+	body .hibe-panel .hib-qr-code {position:fixed;inset:0 auto auto 0;color:#141414;margin:0}
+	body:has(.hib-qr-tools) .hibe-panel :is(.hibe-config,.hibe-actions,.hibe-intro,.hibe-other) {display:none}
+}

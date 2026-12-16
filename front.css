@@ -1,0 +1,26 @@
+.hib-qr-code {
+	margin-inline: auto;
+	max-inline-size: 100%;
+	text-align: center;
+	overflow-wrap: anywhere;
+}
+.hib-qr-code .hib-qr-art {
+	inline-size: min(100%, var(--hib-qr-size,320px));
+	margin-inline: auto;
+	aspect-ratio: 1;
+}
+.hib-qr-code .hib-qr-art:empty { aspect-ratio: auto }
+.hib-qr-code .hib-qr-art svg {
+	display: block;
+	inline-size: 100%;
+	block-size: auto;
+	forced-color-adjust: none;
+}
+.hib-qr-code figcaption, .hib-qr-code .hib-qr-status:not(:empty) { margin-block-start: .8rem }
+.hib-qr-code figcaption { font-size: .95em }
+.hib-qr-code .hib-qr-status { font-weight: 600 }
+@media print {
+	.hib-qr-code { break-inside: avoid; print-color-adjust: exact }
+	.hib-qr-code .hib-qr-art { min-inline-size: 36mm; max-inline-size: 145mm }
+	.hib-qr-code :is(.hib-qr-tools,.hib-qr-status) { display:none !important }
+}
