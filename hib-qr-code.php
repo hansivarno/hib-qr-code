@@ -3,7 +3,7 @@
  * Plugin Name: HIB QR Code
  * Plugin URI: https://www.hansivar.no/hib-qr-code.html
  * Description: Generate QR codes locally in your browser. Share a link, contact, or event in a block, or export a PNG or SVG for print.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Author: Hans Ivar Bendiksen
  * Author URI: https://www.hansivar.no/
  * License: GPL-2.0-or-later
@@ -22,7 +22,7 @@ defined( 'ABSPATH' ) || exit;
 
 const SLUG        = 'hib-qr-code';
 const TITLE       = 'HIB QR Code';
-const VERSION     = '1.0.1';
+const VERSION     = '1.0.2';
 const DIR         = __DIR__ . '/';
 const OPTION      = 'hib_qr_code_options';
 const BLOCK       = 'hib/qr-code';

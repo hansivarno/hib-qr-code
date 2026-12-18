@@ -6,7 +6,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: HIB QR Code 1.0.1\n"
+"Project-Id-Version: HIB QR Code 1.0.2\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-12-15 00:00+0000\n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.10.3\n"
 
-#: panel.php:59
+#: panel.php:61 sharing.php:76
 msgid "Access denied."
 msgstr ""
 
@@ -56,7 +56,7 @@ msgstr ""
 msgid "Choose a darker code on a lighter background for better contrast."
 msgstr ""
 
-#: hib-qr-code.php:202 panel.php:153
+#: hib-qr-code.php:202 panel.php:155
 msgid "Choose image"
 msgstr ""
 
@@ -92,7 +92,7 @@ msgstr ""
 msgid "Current page"
 msgstr ""
 
-#: panel.php:198
+#: panel.php:200
 msgid "Dark mode"
 msgstr ""
 
@@ -124,7 +124,7 @@ msgstr ""
 msgid "End time"
 msgstr ""
 
-#: panel.php:211
+#: panel.php:213
 msgid "Erase settings when this plugin is deleted"
 msgstr ""
 
@@ -152,6 +152,10 @@ msgstr ""
 msgid "H · Highest"
 msgstr ""
 
+#: sharing.php:173
+msgid "I am authorized and agree to share this domain for this plugin."
+msgstr ""
+
 #: product.php:155
 msgid "Image copied."
 msgstr ""
@@ -168,7 +172,7 @@ msgstr ""
 msgid "Latitude, longitude (decimal degrees)"
 msgstr ""
 
-#: panel.php:218
+#: panel.php:220
 msgid "Live preview"
 msgstr ""
 
@@ -204,6 +208,10 @@ msgstr ""
 msgid "Network name (SSID)"
 msgstr ""
 
+#: sharing.php:145
+msgid "Nothing was sent. Check the domain and your consent."
+msgstr ""
+
 #: product.php:190
 msgid ""
 "Only the appearance settings above are saved. These fields stay in this "
@@ -223,7 +231,7 @@ msgstr ""
 msgid "Organization"
 msgstr ""
 
-#: panel.php:190
+#: panel.php:192
 msgid "Original settings restored."
 msgstr ""
 
@@ -243,16 +251,20 @@ msgstr ""
 msgid "Plain text"
 msgstr ""
 
-#: panel.php:208
+#: panel.php:210
 msgid "Plugin preferences"
 msgstr ""
 
-#: panel.php:39
+#: panel.php:41
 msgid "Preview unavailable. Check your values and try again."
 msgstr ""
 
 #: product.php:234
 msgid "Print"
+msgstr ""
+
+#: sharing.php:177
+msgid "Privacy policy"
 msgstr ""
 
 #: product.php:124
@@ -263,6 +275,10 @@ msgstr ""
 msgid "QR code"
 msgstr ""
 
+#: sharing.php:149
+msgid "Removal could not be confirmed. Please try again."
+msgstr ""
+
 #: hib-qr-code.php:202
 msgid "Remove"
 msgstr ""
@@ -271,11 +287,11 @@ msgstr ""
 msgid "Required"
 msgstr ""
 
-#: panel.php:225
+#: panel.php:227
 msgid "Restore defaults"
 msgstr ""
 
-#: panel.php:40
+#: panel.php:42
 msgid "Restore the original settings?"
 msgstr ""
 
@@ -283,16 +299,48 @@ msgstr ""
 msgid "SMS"
 msgstr ""
 
-#: panel.php:224
+#: panel.php:226
 msgid "Save changes"
 msgstr ""
 
-#: panel.php:179
+#: panel.php:181
 msgid "Settings"
 msgstr ""
 
-#: panel.php:190
+#: panel.php:192
 msgid "Settings saved."
+msgstr ""
+
+#: sharing.php:174
+msgid "Share once"
+msgstr ""
+
+#: sharing.php:154
+msgid "Share your website with HIB Tools (optional)"
+msgstr ""
+
+#: sharing.php:167
+msgid "Shared once. No ongoing tracking. Expires on"
+msgstr ""
+
+#: sharing.php:148
+msgid "Sharing could not be confirmed."
+msgstr ""
+
+#: sharing.php:157
+msgid "Sharing requires a public domain name."
+msgstr ""
+
+#: sharing.php:146
+msgid "Sharing stopped. Your submission has been removed."
+msgstr ""
+
+#: sharing.php:171
+msgid ""
+"Show the developer where this plugin is used. Send the domain above, "
+"plugin ID and a random removal key once to plugins.hansivar.no. Only HIB "
+"administrators can see the submission. No publication or visitor "
+"tracking."
 msgstr ""
 
 #: product.php:103
@@ -307,6 +355,12 @@ msgstr ""
 msgid "Start time"
 msgstr ""
 
+#: sharing.php:165
+msgid ""
+"Status unknown. Use the removal button to cancel any submission before "
+"trying again."
+msgstr ""
+
 #: product.php:55
 msgid "Subject"
 msgstr ""
@@ -317,6 +371,12 @@ msgstr ""
 
 #: product.php:153
 msgid "The logo covers some modules. Test the final code with a phone."
+msgstr ""
+
+#: sharing.php:172
+msgid ""
+"The submission expires after 90 days. You can delete it here sooner. "
+"Uninstalling does not withdraw it. All features work without sharing."
 msgstr ""
 
 #: product.php:150
@@ -337,7 +397,7 @@ msgid ""
 "stays under one fifth of the code width."
 msgstr ""
 
-#: panel.php:196
+#: panel.php:198
 msgid "User guide"
 msgstr ""
 
@@ -359,5 +419,13 @@ msgstr ""
 
 #: product.php:62 product.php:63
 msgid "Wi-Fi security"
+msgstr ""
+
+#: sharing.php:169
+msgid "Withdraw and delete submission"
+msgstr ""
+
+#: sharing.php:147
+msgid "Your website was shared privately with HIB Tools."
 msgstr ""
 
